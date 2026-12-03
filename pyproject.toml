@@ -1,0 +1,19 @@
+[project]
+name = "llm-mystery-game"
+version = "0.1.0"
+description = "LLM 추리게임: 외딴 섬 미스터리"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
