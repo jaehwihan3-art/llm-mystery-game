@@ -1,5 +1,7 @@
 # llm-mystery-game
 
+항상 한국어로 답한다. 코드, 명령어, 파일 이름은 원래대로 둔다.
+
 설계 배경은 docs/PRD.md 참고
 
 ## Agent skills
